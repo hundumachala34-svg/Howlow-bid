@@ -1,0 +1,6 @@
+{
+  "name": "Lowest Unique Bid Auction",
+  "description": "An interactive lowest unique bid auction game and simulator. Compete with smart bots, analyze bid frequencies, and find the lowest unmatched number to win!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
